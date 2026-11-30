@@ -31,7 +31,13 @@ This repository contains both native apps: Swift under [`ios/`](ios/) and Kotlin
 | Files | Play local videos and browse supported network and cloud folders. |
 | Platform integration | AirPlay on Apple platforms; picture-in-picture, casting, and a continue-watching widget on Android. Availability depends on the provider and playback path. |
 
-See [verification and remaining coverage](docs/verification.md) before preparing a release. This snapshot contains source, not signed App Store or Play Store packages.
+See [verification and remaining coverage](docs/verification.md) before preparing a release. Signed Android APKs are available below; App Store and Play Store packages are distributed separately.
+
+## Download for Android
+
+[Download Enve Video Player 1.0 (build 11) APK](https://github.com/opisaac9001/Enve-Video-Player/releases/download/android-v1.0-build11/Enve-Video-Player-1.0-build11.apk) · [Release notes and checksums](https://github.com/opisaac9001/Enve-Video-Player/releases/tag/android-v1.0-build11)
+
+This initial preview supports Android 8.0 and newer. Open the APK on your device and allow installation from your browser or file manager when Android asks. GitHub APKs use a different signing certificate from Google Play builds and cannot update a Play installation directly. See [installation, signing, and source details](docs/android-apk.md).
 
 ## Screenshots
 

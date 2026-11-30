@@ -14,7 +14,7 @@ Versions are pinned in `app/build.gradle.kts`, `build.gradle.kts`, and `settings
 | Gradle wrapper | [Gradle](https://github.com/gradle/gradle/blob/master/LICENSE), Apache-2.0 |
 | JUnit, MockK, MockWebServer | Test dependencies; retain their upstream licenses |
 
-The bundled FFmpeg decoder is not covered solely by Media3's Apache license. Preserve the decoder's license and provide the exact corresponding decoder/FFmpeg source and build configuration with binary releases. This source snapshot does not contain prebuilt APKs or AABs.
+The bundled FFmpeg decoder is not covered solely by Media3's Apache license. Preserve the decoder's license and provide the exact corresponding decoder/FFmpeg source and build configuration with binary releases. APKs and their source/notice archives are distributed through the combined repository's [GitHub releases](https://github.com/opisaac9001/Enve-Video-Player/releases).
 
 The Enve logo master is in `BuildSupport/Branding`. Plex, Jellyfin, Emby, Silo, and Premiumize logos identify services; their owners retain trademark and artwork rights. Confirm applicable brand permissions before redistributing changed assets.
 
