@@ -12,6 +12,7 @@
   <a href="https://github.com/opisaac9001/Enve-Video-Player/actions/workflows/ios.yml"><img src="https://img.shields.io/github/actions/workflow/status/opisaac9001/Enve-Video-Player/ios.yml?branch=main&style=for-the-badge&label=iOS" alt="iOS CI status"></a>
   <a href="https://github.com/opisaac9001/Enve-Video-Player/actions/workflows/android.yml"><img src="https://img.shields.io/github/actions/workflow/status/opisaac9001/Enve-Video-Player/android.yml?branch=main&style=for-the-badge&label=Android" alt="Android CI status"></a>
   <a href="https://github.com/opisaac9001/Enve-Video-Player/issues"><img src="https://img.shields.io/github/issues/opisaac9001/Enve-Video-Player?style=for-the-badge&color=F5921A" alt="Open issues"></a>
+  <a href="https://github.com/opisaac9001/Enve-Video-Player/discussions"><img src="https://img.shields.io/badge/GitHub-Discussions-24292F?style=for-the-badge&logo=github" alt="GitHub Discussions"></a>
   <a href="https://discord.gg/Hw4nmXRehb"><img src="https://img.shields.io/badge/Discord-community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord community"></a>
   <a href="./LICENSE.md"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-663399?style=for-the-badge" alt="AGPL-3.0-only license"></a>
 </p>
@@ -102,7 +103,7 @@ Release builds are unsigned without your own ignored signing configuration. Goog
 
 ## Contributing and support
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a change. Use [the issue templates](https://github.com/opisaac9001/Enve-Video-Player/issues/new/choose) for reproducible bugs and focused feature requests. Setup help belongs in [Enve Support](https://github.com/opisaac9001/Enve-Support) or the [Discord community](https://discord.gg/Hw4nmXRehb). See [SUPPORT.md](SUPPORT.md) for reporting guidance and [SECURITY.md](SECURITY.md) for private vulnerability reports.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a change. Use [the issue templates](https://github.com/opisaac9001/Enve-Video-Player/issues/new/choose) for reproducible bugs and focused feature requests. Use [Discussions](https://github.com/opisaac9001/Enve-Video-Player/discussions) for questions and early ideas. Setup help also belongs in [Enve Support](https://github.com/opisaac9001/Enve-Support) or the [Discord community](https://discord.gg/Hw4nmXRehb). See [SUPPORT.md](SUPPORT.md) for reporting guidance and [SECURITY.md](SECURITY.md) for private vulnerability reports.
 
 Contributor instructions live in [AGENTS.md](AGENTS.md), [CLAUDE.md](CLAUDE.md), and the platform guides. Source releases follow [the release process](docs/source-releases.md). Changes in this snapshot are listed in [CHANGELOG.md](CHANGELOG.md).
 

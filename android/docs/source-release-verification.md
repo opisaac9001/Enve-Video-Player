@@ -27,7 +27,7 @@ Obsolete porting notes and comments that narrated implementation were removed. P
 
 ## Remaining release coverage
 
-The source snapshot has not been published. Live login/playback on every provider, physical Apple TV, AirPlay, Chromecast, Google Play purchases, and store-signed release packages were not comprehensively verified in this pass.
+Publication and exported-source results are recorded in the [combined verification report](../../docs/verification.md). Live login/playback on every provider, physical Apple TV, AirPlay, Chromecast, Google Play purchases, and store-signed release packages were not comprehensively verified in this pass.
 
 Premiumize now associates stable provider file IDs with the first observed legacy record key, preserving existing progress, metadata, and download associations across subsequent CDN link changes. Both platforms have persistence and connection-isolation regression tests. Records already orphaned by link changes before the association was created cannot be reliably reconstructed; live Premiumize service playback remains unverified.
 

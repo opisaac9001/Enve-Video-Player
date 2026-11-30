@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Questions and ideas
+    url: https://github.com/opisaac9001/Enve-Video-Player/discussions
+    about: Discuss Video Player usage and early feature ideas.
   - name: Setup and server help
     url: https://github.com/opisaac9001/Enve-Support/issues
     about: Get help connecting and using your media server.
