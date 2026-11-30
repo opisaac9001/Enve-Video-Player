@@ -1,0 +1,43 @@
+name: Apple CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: apple-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    name: Build and test
+    runs-on: macos-26
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: ios
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Prepare playback frameworks
+        run: ./ci_scripts/ci_post_clone.sh
+      - name: Select available iPhone simulator
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available -j > /tmp/devices.json
+          python3 - <<'PYTHON'
+          import json, os
+          with open('/tmp/devices.json') as f:
+              runtimes = json.load(f)['devices']
+          phones = [d for runtime, devices in runtimes.items() if 'iOS' in runtime for d in devices if d['name'].startswith('iPhone')]
+          if not phones:
+              raise SystemExit('Install an iOS Simulator runtime before running this workflow.')
+          with open(os.environ['GITHUB_ENV'], 'a') as f:
+              f.write('TEST_SIMULATOR=' + phones[0]['udid'] + '\n')
+          PYTHON
+      - name: Core tests
+        run: xcodebuild -project EnvePlex.xcodeproj -scheme EnvePlex -destination "platform=iOS Simulator,id=$TEST_SIMULATOR" -derivedDataPath .build/DerivedData -parallel-testing-enabled NO -quiet test
+      - name: Silo contract tests
+        run: xcodebuild -project EnvePlex.xcodeproj -scheme SiloTests -destination "platform=iOS Simulator,id=$TEST_SIMULATOR" -derivedDataPath .build/DerivedData -parallel-testing-enabled NO -quiet test
+      - name: Build Apple TV
+        run: xcodebuild -project EnvePlex.xcodeproj -scheme EnvePlexTV -destination 'generic/platform=tvOS Simulator' -derivedDataPath .build/DerivedData -quiet build

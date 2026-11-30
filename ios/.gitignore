@@ -1,0 +1,30 @@
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xcworkspace/xcuserdata/
+.build/
+*.o
+*.d
+
+# Local-only build config (developer's signing team ID, etc.)
+Configs/Local.xcconfig
+
+# Local framework link; recreate on machines that need VLC builds.
+Frameworks/MobileVLCKit.xcframework
+Frameworks/TVVLCKit.xcframework
+docs/imagine/reference-ui/
+
+# Credentials, signing assets, and local verification output
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+*.xcresult/
+*.log
+public-source/

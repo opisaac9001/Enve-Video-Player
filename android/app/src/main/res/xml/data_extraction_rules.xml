@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- API 31+. Exclude the encrypted vault from both cloud backup and
+     device-to-device transfer: its Keystore master key is device-bound, so a
+     restored copy is undecryptable and would crash on first read. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="enve_video_vault.xml" />
+        <exclude domain="sharedpref" path="enve_video_widget.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="enve_video_vault.xml" />
+        <exclude domain="sharedpref" path="enve_video_widget.xml" />
+    </device-transfer>
+</data-extraction-rules>

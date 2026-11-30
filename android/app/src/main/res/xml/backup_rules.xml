@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pre-31 Auto Backup. The encrypted vault is tied to a device-bound Keystore
+     key that never leaves the device, so backing it up only yields an
+     undecryptable file on restore. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="enve_video_vault.xml" />
+    <exclude domain="sharedpref" path="enve_video_widget.xml" />
+</full-backup-content>

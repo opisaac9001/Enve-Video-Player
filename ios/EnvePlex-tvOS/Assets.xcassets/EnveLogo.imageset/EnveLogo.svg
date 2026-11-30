@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="title desc">
+  <title id="title">Enve Video Player</title>
+  <desc id="desc">Five DVD cases fan out behind a cream video card with an amber play symbol, resting on a warm wooden shelf.</desc>
+  <g stroke="#1C1513" stroke-linejoin="round" id="cases">
+    <g transform="rotate(-14 512 900)">
+      <rect x="427" y="200" width="170" height="360" rx="14" fill="#B95726" stroke-width="8" />
+      <path d="M441 200 H453 V560 H441 Q427 560 427 546 V214 Q427 200 441 200 Z" fill="#794B31" stroke-width="8" />
+      <rect x="463" y="220" width="116" height="320" rx="8" fill="#F4C05F" stroke-width="7" />
+      <rect x="477" y="240" width="88" height="14" rx="7" fill="#B95726" stroke="none" />
+    </g>
+    <g transform="rotate(-7 512 900)">
+      <rect x="427" y="200" width="170" height="360" rx="14" fill="#EA9026" stroke-width="8" />
+      <path d="M441 200 H453 V560 H441 Q427 560 427 546 V214 Q427 200 441 200 Z" fill="#B95726" stroke-width="8" />
+      <rect x="463" y="220" width="116" height="320" rx="8" fill="#F6DEAA" stroke-width="7" />
+      <rect x="477" y="240" width="88" height="14" rx="7" fill="#B95726" stroke="none" />
+    </g>
+    <g>
+      <rect x="427" y="200" width="170" height="360" rx="14" fill="#F4C05F" stroke-width="8" />
+      <path d="M441 200 H453 V560 H441 Q427 560 427 546 V214 Q427 200 441 200 Z" fill="#EA9026" stroke-width="8" />
+      <rect x="463" y="220" width="116" height="320" rx="8" fill="#F6DEAA" stroke-width="7" />
+      <rect x="477" y="240" width="88" height="14" rx="7" fill="#EA9026" stroke="none" />
+    </g>
+    <g transform="rotate(7 512 900)">
+      <rect x="427" y="200" width="170" height="360" rx="14" fill="#EA9026" stroke-width="8" />
+      <path d="M441 200 H453 V560 H441 Q427 560 427 546 V214 Q427 200 441 200 Z" fill="#B95726" stroke-width="8" />
+      <rect x="463" y="220" width="116" height="320" rx="8" fill="#F6DEAA" stroke-width="7" />
+      <rect x="477" y="240" width="88" height="14" rx="7" fill="#B95726" stroke="none" />
+    </g>
+    <g transform="rotate(14 512 900)">
+      <rect x="427" y="200" width="170" height="360" rx="14" fill="#B95726" stroke-width="8" />
+      <path d="M441 200 H453 V560 H441 Q427 560 427 546 V214 Q427 200 441 200 Z" fill="#794B31" stroke-width="8" />
+      <rect x="463" y="220" width="116" height="320" rx="8" fill="#F4C05F" stroke-width="7" />
+      <rect x="477" y="240" width="88" height="14" rx="7" fill="#B95726" stroke="none" />
+    </g>
+  </g>
+  <g stroke="#1C1513" stroke-linejoin="round" id="foreground">
+    <path d="M258 794 H334 Q334 846 296 866 H270 Q258 866 258 854 Z" fill="#794B31" stroke-width="9" />
+    <path d="M766 794 H690 Q690 846 728 866 H754 Q766 866 766 854 Z" fill="#794B31" stroke-width="9" />
+    <rect x="236" y="432" width="552" height="312" rx="34" fill="#794B31" stroke-width="9" />
+    <rect x="236" y="414" width="552" height="312" rx="34" fill="#F6DEAA" stroke-width="9" />
+    <path d="M468 486 L600 562 L468 638 Z" fill="#EA9026" stroke-width="9" />
+    <rect x="290" y="668" width="444" height="24" rx="12" fill="#794B31" stroke-width="7" />
+    <rect x="290" y="668" width="270" height="24" rx="12" fill="#EA9026" stroke-width="7" />
+    <rect x="176" y="744" width="672" height="52" rx="20" fill="#794B31" stroke-width="9" />
+    <rect x="206" y="760" width="612" height="12" rx="6" fill="#B95726" stroke="none" />
+  </g>
+</svg>

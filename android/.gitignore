@@ -1,0 +1,30 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+.DS_Store
+*.keystore
+*.jks
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Locally-produced release bundles — not source of truth
+app/release/
+keystore.properties
+
+# Credentials, signing assets, and local verification output
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+*.xcresult/
+*.log
+public-source/
